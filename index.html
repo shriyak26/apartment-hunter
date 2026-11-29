@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-C2O7GJPe.js"></script>
+    <script type="module" crossorigin src="./assets/index-Dys0R2xv.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BtwjCTKj.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BmUeoLN9.css">
   </head>
   <body>
     <header class="app-header">
@@ -179,6 +179,7 @@
                 <span>Utilities not in rent, estimated ($/month)</span>
                 <input name="utilitiesEstimate" type="number" min="0" step="1" inputmode="numeric" placeholder="e.g. 80 for electric + gas" />
                 <small class="field-error" data-error-for="utilitiesEstimate"></small>
+                <small class="muted utilities-hint" id="utilities-hint"></small>
               </label>
               <div class="field wide">
                 <span>Utilities included in rent</span>
@@ -378,6 +379,10 @@
           <label class="check-control">
             <input id="hide-rejected" type="checkbox" />
             <span>Hide rejected</span>
+          </label>
+          <label class="check-control">
+            <input id="estimate-utilities" type="checkbox" />
+            <span>Estimate unknown utilities</span>
           </label>
           <label class="check-control" id="afford-only-control" hidden>
             <input id="afford-only" type="checkbox" />
