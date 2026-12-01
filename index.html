@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-B6fny8W-.js"></script>
+    <script type="module" crossorigin src="./assets/index-BqkHVMFn.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-B2WX--LT.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BtWMMOhD.css">
   </head>
   <body>
     <header class="app-header">
@@ -622,6 +622,20 @@
       </form>
     </dialog>
 
+    <dialog id="message-dialog" class="dialog message-dialog" aria-labelledby="message-title">
+      <h2 id="message-title">Message the landlord</h2>
+      <p class="small muted" id="message-note"></p>
+      <label class="field">
+        <span>Your message (edit it if you like)</span>
+        <textarea id="message-text" rows="12"></textarea>
+      </label>
+      <div class="dialog-actions">
+        <button type="button" class="primary" id="message-copy">Copy</button>
+        <a class="button-link" id="message-email" hidden>Open in email</a>
+        <button type="button" class="secondary" id="message-close">Close</button>
+      </div>
+    </dialog>
+
     <dialog id="decide-dialog" class="dialog decide-dialog" aria-labelledby="decide-title">
       <h2 id="decide-title">Which would you rather have?</h2>
       <p class="small muted" id="decide-progress"></p>
@@ -654,6 +668,6 @@
       <span id="toast-icon" class="toast-icon" aria-hidden="true"></span>
       <span id="toast-message"></span>
       <button type="button" id="toast-action" class="toast-action" hidden>Undo</button>
-    </div>
+    </div>
   </body>
 </html>
