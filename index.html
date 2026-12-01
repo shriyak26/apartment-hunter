@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-FdjCROUo.js"></script>
+    <script type="module" crossorigin src="./assets/index-B6fny8W-.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-C2XSbAzO.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-B2WX--LT.css">
   </head>
   <body>
     <header class="app-header">
@@ -389,6 +389,10 @@
             <input id="estimate-utilities" type="checkbox" />
             <span>Estimate unknown utilities</span>
           </label>
+          <label class="check-control" id="must-haves-only-control" hidden>
+            <input id="must-haves-only" type="checkbox" />
+            <span>Only places with my must-haves</span>
+          </label>
           <label class="check-control" id="afford-only-control" hidden>
             <input id="afford-only" type="checkbox" />
             <span>Only what I can afford</span>
@@ -398,6 +402,11 @@
         <details class="importance" id="importance-panel" hidden>
           <summary>What matters to you? <span class="muted">Sets how the score is worked out</span></summary>
           <div class="importance-fields" id="importance-fields"></div>
+        </details>
+        <details class="importance must-haves-panel" id="must-haves-panel" hidden>
+          <summary>Must-haves <span class="muted">Deal-breakers flagged on each card</span></summary>
+          <p class="small muted">Places that clearly miss one get a red ⚠ chip. Places still marked "Not sure" get a ? chip, so you know what to ask.</p>
+          <div class="must-haves-fields" id="must-haves-fields"></div>
         </details>
         <details class="importance my-places-panel" id="my-places-panel" hidden>
           <summary>My places <span class="muted">Walking and biking times on each card</span></summary>
