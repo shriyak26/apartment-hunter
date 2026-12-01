@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-C32WagX6.js"></script>
+    <script type="module" crossorigin src="./assets/index-zutM7PPj.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BmUeoLN9.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-C2XSbAzO.css">
   </head>
   <body>
     <header class="app-header">
@@ -334,6 +334,7 @@
             <input id="search-filter" type="search" placeholder="Search names, addresses, notes, pros…" autocomplete="off" maxlength="80" enterkeyhint="search" />
           </label>
           <div class="filter-chips" id="status-filters" role="group" aria-label="Show apartments by status"></div>
+          <button type="button" class="secondary small-button" id="decide-open" hidden>🤔 Help me decide</button>
           <button type="button" class="secondary small-button options-toggle" id="options-toggle" aria-expanded="false" aria-controls="list-options">
             Sort &amp; filter<span id="options-count"></span>
           </button>
@@ -610,6 +611,19 @@
           <button type="submit" class="primary" id="join-submit">Join</button>
         </div>
       </form>
+    </dialog>
+
+    <dialog id="decide-dialog" class="dialog decide-dialog" aria-labelledby="decide-title">
+      <h2 id="decide-title">Which would you rather have?</h2>
+      <p class="small muted" id="decide-progress"></p>
+      <div class="decide-pair" id="decide-pair"></div>
+      <div class="decide-ranking" id="decide-ranking" hidden></div>
+      <div class="dialog-actions">
+        <button type="button" class="secondary" id="decide-skip">Can't decide</button>
+        <button type="button" class="secondary" id="decide-toggle-ranking">See ranking</button>
+        <button type="button" class="secondary" id="decide-reset">Start over</button>
+        <button type="button" class="secondary" id="decide-close">Close</button>
+      </div>
     </dialog>
 
     <dialog id="photo-dialog" class="dialog photo-dialog" aria-label="Photo">
