@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-30T23:52:47.760Z",
+ "checkedAt": "2026-12-02T08:24:50.915Z",
  "units": [
   {
    "id": "129530",
@@ -389,7 +389,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-11-24T20:58:25.981Z"
+    "checkedAt": "2026-12-02T08:24:50.915Z"
    }
   },
   {
@@ -1256,43 +1256,6 @@
     ],
     "utilityFee": 140,
     "utilitiesText": "Water, Internet, Sewer, Trash Hauling, Recycling",
-    "amenities": [
-     "Leased Parking",
-     "JSM VIP Program Access",
-     "JSM Fitness Center Access",
-     "JSM Student Center Access"
-    ],
-    "checkedAt": "2026-11-30T23:52:47.760Z"
-   }
-  },
-  {
-   "id": "250076",
-   "building": "1108 W. Nevada",
-   "address": "1108 W. Nevada, Urbana, IL 61801",
-   "bedrooms": 0,
-   "bathrooms": 1,
-   "rentLow": 975,
-   "rentHigh": 975,
-   "available": "Fall 2027",
-   "link": "https://jsmliving.com/node/250075?bedrooms=0&unittype=1108N-0-1-STANDARD",
-   "point": {
-    "lat": 40.1062408,
-    "lng": -88.2224628
-   },
-   "details": {
-    "phone": "(217) 302-7323",
-    "laundry": "in-building",
-    "parking": "paid",
-    "utilitiesIncluded": [
-     "water",
-     "electric",
-     "gas",
-     "heat",
-     "internet",
-     "trash"
-    ],
-    "utilityFee": 135,
-    "utilitiesText": "Water, Internet, Sewer, Trash Hauling, Electric/Gas(Boiler Heat & Hot Water)",
     "amenities": [
      "Leased Parking",
      "JSM VIP Program Access",
