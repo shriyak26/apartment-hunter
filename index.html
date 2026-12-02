@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-lEKP7EX0.js"></script>
+    <script type="module" crossorigin src="./assets/index-C_Ji-YPS.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CWEjvQPZ.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BSlK0maE.css">
   </head>
   <body>
     <header class="app-header">
@@ -340,6 +340,7 @@
           </label>
           <div class="filter-chips" id="status-filters" role="group" aria-label="Show apartments by status"></div>
           <button type="button" class="secondary small-button" id="decide-open" hidden>🤔 Help me decide</button>
+          <button type="button" class="secondary small-button" id="gallery-toggle" aria-pressed="false" hidden>📷 Photos</button>
           <button type="button" class="secondary small-button options-toggle" id="options-toggle" aria-expanded="false" aria-controls="list-options">
             Sort &amp; filter<span id="options-count"></span>
           </button>
@@ -404,49 +405,52 @@
           </label>
           </div>
         </div>
-        <details class="importance stats-panel" id="stats-panel" hidden>
-          <summary>Your search so far <span class="muted" id="stats-hint"></span></summary>
-          <div id="stats-body"></div>
-        </details>
-        <details class="importance cost-chart-panel" id="cost-chart-panel" hidden>
-          <summary>Cost vs. budget <span class="muted" id="cost-chart-hint"></span></summary>
-          <div id="cost-chart-body"></div>
-        </details>
-        <details class="importance" id="importance-panel" hidden>
-          <summary>What matters to you? <span class="muted">Sets how the score is worked out</span></summary>
-          <div class="importance-fields" id="importance-fields"></div>
-        </details>
-        <details class="importance must-haves-panel" id="must-haves-panel" hidden>
-          <summary>Must-haves <span class="muted">Deal-breakers flagged on each card</span></summary>
-          <p class="small muted">Places that clearly miss one get a red ⚠ chip. Places still marked "Not sure" get a ? chip, so you know what to ask.</p>
-          <div class="must-haves-fields" id="must-haves-fields"></div>
-        </details>
-        <details class="importance my-places-panel" id="my-places-panel" hidden>
-          <summary>My places <span class="muted">Walking and biking times on each card</span></summary>
-          <p class="small muted">Add spots you go to each week, like a class building, work, or the gym. Times are estimates from distance, not exact routes.</p>
-          <ul class="my-places-list" id="my-places-list" hidden></ul>
-          <form class="my-places-form" id="my-places-form" novalidate onsubmit="return false">
-            <label class="field">
-              <span>Name</span>
-              <input name="placeName" type="text" maxlength="40" placeholder="e.g. Siebel Center" autocomplete="off" />
-            </label>
-            <label class="field">
-              <span>Address</span>
-              <input name="placeAddress" type="text" placeholder="e.g. 201 N Goodwin Ave, Urbana" autocomplete="off" />
-            </label>
-            <button type="submit" class="secondary" id="my-places-add">Add place</button>
-            <p class="field-error" id="my-places-error" role="alert" hidden></p>
-          </form>
-        </details>
-        <details class="importance backup-panel" id="backup-panel" hidden>
-          <summary>Backup &amp; restore <span class="muted">Save your list to a file or spreadsheet</span></summary>
-          <p class="small muted" id="backup-note">Your list lives in this browser. Download a backup now and then, so clearing the browser doesn't lose it.</p>
-          <div class="backup-actions">
-            <button type="button" class="secondary" id="backup-download">⬇ Download backup</button>
-            <button type="button" class="secondary" id="spreadsheet-download">⬇ Download spreadsheet</button>
-            <button type="button" class="secondary" id="backup-restore">⬆ Restore from a backup</button>
-            <input type="file" id="backup-file" accept=".json,application/json" hidden />
-          </div>
+        <details class="importance tools-panel" id="tools-panel" hidden>
+          <summary>🧰 Tools &amp; settings <span class="muted" id="tools-hint"></span></summary>
+          <details class="importance stats-panel" id="stats-panel" hidden>
+            <summary>Your search so far <span class="muted" id="stats-hint"></span></summary>
+            <div id="stats-body"></div>
+          </details>
+          <details class="importance cost-chart-panel" id="cost-chart-panel" hidden>
+            <summary>Cost vs. budget <span class="muted" id="cost-chart-hint"></span></summary>
+            <div id="cost-chart-body"></div>
+          </details>
+          <details class="importance" id="importance-panel" hidden>
+            <summary>What matters to you? <span class="muted">Sets how the score is worked out</span></summary>
+            <div class="importance-fields" id="importance-fields"></div>
+          </details>
+          <details class="importance must-haves-panel" id="must-haves-panel" hidden>
+            <summary>Must-haves <span class="muted">Deal-breakers flagged on each card</span></summary>
+            <p class="small muted">Places that clearly miss one get a red ⚠ chip. Places still marked "Not sure" get a ? chip, so you know what to ask.</p>
+            <div class="must-haves-fields" id="must-haves-fields"></div>
+          </details>
+          <details class="importance my-places-panel" id="my-places-panel" hidden>
+            <summary>My places <span class="muted">Walking and biking times on each card</span></summary>
+            <p class="small muted">Add spots you go to each week, like a class building, work, or the gym. Times are estimates from distance, not exact routes.</p>
+            <ul class="my-places-list" id="my-places-list" hidden></ul>
+            <form class="my-places-form" id="my-places-form" novalidate onsubmit="return false">
+              <label class="field">
+                <span>Name</span>
+                <input name="placeName" type="text" maxlength="40" placeholder="e.g. Siebel Center" autocomplete="off" />
+              </label>
+              <label class="field">
+                <span>Address</span>
+                <input name="placeAddress" type="text" placeholder="e.g. 201 N Goodwin Ave, Urbana" autocomplete="off" />
+              </label>
+              <button type="submit" class="secondary" id="my-places-add">Add place</button>
+              <p class="field-error" id="my-places-error" role="alert" hidden></p>
+            </form>
+          </details>
+          <details class="importance backup-panel" id="backup-panel" hidden>
+            <summary>Backup &amp; restore <span class="muted">Save your list to a file or spreadsheet</span></summary>
+            <p class="small muted" id="backup-note">Your list lives in this browser. Download a backup now and then, so clearing the browser doesn't lose it.</p>
+            <div class="backup-actions">
+              <button type="button" class="secondary" id="backup-download">⬇ Download backup</button>
+              <button type="button" class="secondary" id="spreadsheet-download">⬇ Download spreadsheet</button>
+              <button type="button" class="secondary" id="backup-restore">⬆ Restore from a backup</button>
+              <input type="file" id="backup-file" accept=".json,application/json" hidden />
+            </div>
+          </details>
         </details>
         <details class="importance activity-panel" id="activity-panel" hidden>
           <summary>Recent changes <span class="muted" id="activity-summary"></span></summary>
@@ -499,6 +503,10 @@
             <button type="button" class="link-button" id="empty-add">open the full form</button>, for a place you saw on
             Zillow, Facebook, or the Map tab.
           </p>
+          <p id="sample-offer">
+            Just looking around?
+            <button type="button" class="secondary small-button" id="sample-add">Try it with sample places</button>
+          </p>
         </div>
         <div id="filter-empty" class="empty" hidden>
           <svg class="illustration" viewBox="0 0 200 140" aria-hidden="true" focusable="false">
@@ -515,6 +523,14 @@
           <p id="filter-empty-text"></p>
           <button type="button" class="secondary" id="clear-filters">Clear filters</button>
         </div>
+        <div class="sample-note" id="sample-note" hidden>
+          <p>These sample places are made up, so try anything: edit one, compare two, or change a status.</p>
+          <button type="button" class="secondary small-button" id="sample-clear">Clear sample places</button>
+        </div>
+        <section class="gallery" id="gallery" aria-label="Photos of your apartments" hidden>
+          <p class="small muted" id="gallery-note"></p>
+          <ul class="gallery-grid" id="gallery-grid"></ul>
+        </section>
         <ul id="listing-list" class="listing-list"></ul>
         <details class="importance archived-panel" id="archived-panel" hidden>
           <summary>🗄 Archived (<span id="archived-count">0</span>) <span class="muted">Out of the way, not deleted</span></summary>
@@ -682,7 +698,7 @@
       <span id="toast-icon" class="toast-icon" aria-hidden="true"></span>
       <span id="toast-message"></span>
       <button type="button" id="toast-action" class="toast-action" hidden>Undo</button>
-    </div>
+    </div>
     <!-- Filled in and shown only while printing a tour sheet; the rest of the page is hidden then. -->
     <section class="tour-sheet" id="tour-sheet" aria-hidden="true"></section>
   </body>
