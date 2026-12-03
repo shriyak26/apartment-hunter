@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-BKFEkEX8.js"></script>
+    <script type="module" crossorigin src="./assets/index-2c1cyJIo.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CZqIw4lx.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-BMxmoD19.css">
   </head>
   <body>
     <header class="app-header">
@@ -564,7 +564,10 @@
 
       <section class="panel guide-panel" id="guide-panel" aria-labelledby="guide-title" hidden>
         <h2 id="guide-title">Renting guide</h2>
-        <p class="muted">Common questions about leases and renting. Tap a question to see the answer.</p>
+        <p class="muted">
+          Common questions about leases and renting. Tap a question to see the answer.
+          <button type="button" class="link-button" id="welcome-replay">Show the app tour again</button>
+        </p>
         <div class="guide-questions">
           <details class="importance">
             <summary>When should I start looking for next year's apartment?</summary>
@@ -655,6 +658,20 @@
           <button type="submit" class="primary" id="join-submit">Join</button>
         </div>
       </form>
+    </dialog>
+
+    <dialog id="welcome-dialog" class="welcome-dialog" aria-labelledby="welcome-title" aria-describedby="welcome-text">
+      <div class="welcome-spot" id="welcome-spot" aria-hidden="true"></div>
+      <div class="welcome-card" id="welcome-card">
+        <p class="small muted" id="welcome-progress"></p>
+        <h2 id="welcome-title"></h2>
+        <p id="welcome-text" aria-live="polite"></p>
+        <div class="welcome-actions">
+          <button type="button" class="link-button" id="welcome-skip">Skip tour</button>
+          <button type="button" class="secondary" id="welcome-back">Back</button>
+          <button type="button" class="primary" id="welcome-next">Next</button>
+        </div>
+      </div>
     </dialog>
 
     <dialog id="feedback-dialog" class="dialog message-dialog" aria-labelledby="feedback-title">
