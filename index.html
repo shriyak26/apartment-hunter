@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-C_Ji-YPS.js"></script>
+    <script type="module" crossorigin src="./assets/index-BKFEkEX8.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BSlK0maE.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CZqIw4lx.css">
   </head>
   <body>
     <header class="app-header">
@@ -37,7 +37,10 @@
           <button type="button" class="secondary theme-toggle" id="theme-toggle"></button>
         </div>
       </div>
-      <p class="tagline">Keep every place you're considering in one list.</p>
+      <p class="tagline">
+        Keep every place you're considering in one list.
+        <button type="button" class="link-button feedback-link" id="feedback-open">Give feedback</button>
+      </p>
       <svg class="header-skyline" viewBox="0 0 600 90" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
         <circle cx="520" cy="26" r="16" class="sky-sun" />
         <g class="sky-back">
@@ -525,7 +528,10 @@
         </div>
         <div class="sample-note" id="sample-note" hidden>
           <p>These sample places are made up, so try anything: edit one, compare two, or change a status.</p>
-          <button type="button" class="secondary small-button" id="sample-clear">Clear sample places</button>
+          <div class="sample-note-actions">
+            <button type="button" class="secondary small-button" id="feedback-open-samples">Give feedback</button>
+            <button type="button" class="secondary small-button" id="sample-clear">Clear sample places</button>
+          </div>
         </div>
         <section class="gallery" id="gallery" aria-label="Photos of your apartments" hidden>
           <p class="small muted" id="gallery-note"></p>
@@ -649,6 +655,22 @@
           <button type="submit" class="primary" id="join-submit">Join</button>
         </div>
       </form>
+    </dialog>
+
+    <dialog id="feedback-dialog" class="dialog message-dialog" aria-labelledby="feedback-title">
+      <h2 id="feedback-title">Give feedback</h2>
+      <p class="small muted">Answer any of these, then send the message yourself. Nothing is sent from the app.</p>
+      <div class="feedback-questions" id="feedback-questions"></div>
+      <label class="field" id="feedback-preview-field" hidden>
+        <span>Your message</span>
+        <textarea id="feedback-preview" rows="6" readonly></textarea>
+      </label>
+      <p class="field-error small" id="feedback-error" role="alert" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" class="primary" id="feedback-copy">Copy message</button>
+        <button type="button" class="secondary" id="feedback-share">Share</button>
+        <button type="button" class="secondary" id="feedback-close">Close</button>
+      </div>
     </dialog>
 
     <dialog id="message-dialog" class="dialog message-dialog" aria-labelledby="message-title">
