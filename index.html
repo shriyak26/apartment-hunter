@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-2c1cyJIo.js"></script>
+    <script type="module" crossorigin src="./assets/index-BVU5jJYE.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-BMxmoD19.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-IwQkoASV.css">
   </head>
   <body>
     <header class="app-header">
@@ -120,6 +120,18 @@
           Picked up where you left off: this is your unsaved draft.
           <button type="button" class="link-button" id="clear-draft">Clear draft</button>
         </p>
+        <details class="importance paste-panel" id="paste-panel">
+          <summary>📋 Paste a listing <span class="muted">Fills in the form for you</span></summary>
+          <label class="field">
+            <span>Copy the listing's text from any website or message, and paste it here</span>
+            <textarea id="paste-text" rows="5" maxlength="20000" placeholder="e.g. 2 bed, 1 bath at 309 E Green St. $1,250/month, 850 sq ft, cats allowed."></textarea>
+          </label>
+          <button type="button" class="secondary" id="paste-fill">Fill in the form</button>
+          <div class="paste-result" id="paste-result" role="status" hidden>
+            <div id="paste-lines"></div>
+            <button type="button" class="link-button" id="paste-undo">Undo</button>
+          </div>
+        </details>
         <form id="listing-form" novalidate onsubmit="return false">
           <fieldset>
             <legend>🏠 Basics</legend>
@@ -332,6 +344,20 @@
           </div>
           <div class="duplicate-note" id="quick-duplicate" role="alert" hidden></div>
         </form>
+        <section class="countdown" aria-labelledby="countdown-title">
+          <div class="countdown-top">
+            <h3 id="countdown-title">When do you move out?</h3>
+            <label class="countdown-date">
+              <span>Move-out date</span>
+              <input id="move-date" type="date" />
+            </label>
+          </div>
+          <p class="field-error small" id="move-date-error" role="alert"></p>
+          <div id="countdown-details" hidden>
+            <ol class="countdown-steps" id="countdown-steps"></ol>
+            <p id="countdown-todo"></p>
+          </div>
+        </section>
         <section class="coming-up" id="coming-up" aria-labelledby="coming-up-title" hidden>
           <h3 id="coming-up-title">Coming up</h3>
           <ul id="coming-up-list"></ul>
