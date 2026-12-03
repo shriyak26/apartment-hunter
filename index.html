@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-BVU5jJYE.js"></script>
+    <script type="module" crossorigin src="./assets/index-lsG62GbQ.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-IwQkoASV.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-jq9N9XSq.css">
   </head>
   <body>
     <header class="app-header">
@@ -697,6 +697,76 @@
           <button type="button" class="secondary" id="welcome-back">Back</button>
           <button type="button" class="primary" id="welcome-next">Next</button>
         </div>
+      </div>
+    </dialog>
+
+    <dialog id="tour-mode" class="tour-mode" aria-labelledby="tour-mode-title">
+      <header class="tour-mode-top">
+        <div>
+          <h2 id="tour-mode-title"></h2>
+          <p class="small muted" id="tour-mode-address"></p>
+        </div>
+        <button type="button" class="secondary" id="tour-mode-close">Close</button>
+      </header>
+      <div class="tour-mode-body">
+        <p class="muted">Tap as you walk around. Everything saves as you go.</p>
+        <section aria-labelledby="tour-mode-check-title">
+          <h3 id="tour-mode-check-title">Check</h3>
+          <div class="tour-mode-checks" id="tour-mode-checklist"></div>
+        </section>
+        <section aria-labelledby="tour-mode-pros-title">
+          <h3 id="tour-mode-pros-title">👍 What's good?</h3>
+          <div class="tour-mode-tags" id="tour-mode-pros"></div>
+        </section>
+        <section aria-labelledby="tour-mode-cons-title">
+          <h3 id="tour-mode-cons-title">👎 What's not?</h3>
+          <div class="tour-mode-tags" id="tour-mode-cons"></div>
+        </section>
+        <section aria-labelledby="tour-mode-rate-title">
+          <h3 id="tour-mode-rate-title">Rate it <span class="small muted">1 is poor, 5 is great</span></h3>
+          <div id="tour-mode-ratings"></div>
+        </section>
+        <label class="tour-mode-notes">
+          <span>Notes</span>
+          <textarea id="tour-mode-notes" rows="4" maxlength="2000" placeholder="What you saw and heard, and answers to your questions"></textarea>
+        </label>
+      </div>
+      <footer class="tour-mode-bottom">
+        <p class="field-error small" id="tour-mode-error" role="alert"></p>
+        <button type="button" class="primary" id="tour-mode-finish">Finish tour</button>
+      </footer>
+    </dialog>
+
+    <dialog id="bill-dialog" class="dialog bill-dialog" aria-labelledby="bill-title">
+      <h2 id="bill-title">Split the bills</h2>
+      <p class="small muted" id="bill-place"></p>
+      <h3>Who's splitting?</h3>
+      <ul class="bill-rows" id="bill-people"></ul>
+      <form class="bill-add" id="bill-person-form" novalidate onsubmit="return false">
+        <input id="bill-person-name" type="text" maxlength="40" placeholder="Roommate's name" aria-label="Roommate's name" autocomplete="off" />
+        <button type="submit" class="secondary">Add</button>
+      </form>
+      <label class="bill-rent-by">
+        <span>Split the rent</span>
+        <select id="bill-rent-by">
+          <option value="even">Evenly</option>
+          <option value="size">By room size</option>
+        </select>
+      </label>
+      <p class="small muted" id="bill-hint" role="status"></p>
+      <h3>Monthly bills</h3>
+      <ul class="bill-rows" id="bill-list"></ul>
+      <form class="bill-add bill-add-amount" id="bill-form" novalidate onsubmit="return false">
+        <input id="bill-name" type="text" maxlength="40" placeholder="e.g. Internet" aria-label="Bill" autocomplete="off" />
+        <input id="bill-amount" type="text" inputmode="decimal" placeholder="$" aria-label="Monthly amount in dollars" autocomplete="off" />
+        <button type="submit" class="secondary">Add</button>
+      </form>
+      <p class="field-error small" id="bill-error" role="alert"></p>
+      <h3>Each person owes, every month</h3>
+      <ul class="bill-rows bill-totals" id="bill-totals"></ul>
+      <div class="dialog-actions">
+        <button type="button" class="primary" id="bill-share">Share with roommates</button>
+        <button type="button" class="secondary" id="bill-close">Close</button>
       </div>
     </dialog>
 
