@@ -17,9 +17,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-CnCA6eFW.js"></script>
+    <script type="module" crossorigin src="./assets/index-D-weaiAh.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-CEoN-XHA.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-SmovJvQA.css">
   </head>
   <body>
     <header class="app-header">
@@ -448,6 +448,29 @@
             <summary>Cost vs. budget <span class="muted" id="cost-chart-hint"></span></summary>
             <div id="cost-chart-body"></div>
           </details>
+          <details class="importance afford-panel" id="afford-panel">
+            <summary>What can I afford? <span class="muted" id="afford-hint"></span></summary>
+            <p class="small muted">Saved on this device only. It's never shared or put in backups.</p>
+            <div class="afford-fields">
+              <label class="field">
+                <span>Monthly income ($)</span>
+                <input id="afford-income" type="text" inputmode="decimal" maxlength="12" placeholder="e.g. 900" autocomplete="off" />
+                <small class="muted">Jobs, or help from family</small>
+              </label>
+              <label class="field">
+                <span>Aid or savings for the year ($)</span>
+                <input id="afford-aid" type="text" inputmode="decimal" maxlength="12" placeholder="e.g. 6000" autocomplete="off" />
+                <small class="muted">What's left after tuition</small>
+              </label>
+              <label class="field">
+                <span>Monthly spending ($)</span>
+                <input id="afford-spending" type="text" inputmode="decimal" maxlength="12" placeholder="e.g. 400" autocomplete="off" />
+                <small class="muted">Food, phone, fun. Not rent or utilities</small>
+              </label>
+            </div>
+            <div class="afford-result" id="afford-result" role="status"></div>
+            <button type="button" class="primary" id="afford-use" hidden></button>
+          </details>
           <details class="importance" id="importance-panel" hidden>
             <summary>What matters to you? <span class="muted">Sets how the score is worked out</span></summary>
             <div class="importance-fields" id="importance-fields"></div>
@@ -771,6 +794,27 @@
       <div class="dialog-actions">
         <button type="button" class="primary" id="bill-share">Share with roommates</button>
         <button type="button" class="secondary" id="bill-close">Close</button>
+      </div>
+    </dialog>
+
+    <dialog id="condition-dialog" class="dialog condition-dialog" aria-labelledby="condition-title">
+      <h2 id="condition-title">Move-in condition report</h2>
+      <p class="small muted" id="condition-place"></p>
+      <p class="small">Before you unpack, write down anything that's already damaged. Take photos too, and send your landlord a copy.</p>
+      <label class="condition-date">
+        <span>Checked on</span>
+        <input id="condition-date" type="date" />
+      </label>
+      <div id="condition-rooms"></div>
+      <form class="condition-add" id="condition-form" novalidate onsubmit="return false">
+        <input id="condition-room-name" type="text" maxlength="40" placeholder="e.g. Balcony" aria-label="Another room" autocomplete="off" />
+        <button type="submit" class="secondary">Add</button>
+      </form>
+      <p class="field-error small" id="condition-error" role="alert"></p>
+      <div class="dialog-actions">
+        <button type="button" class="primary" id="condition-share">Share</button>
+        <button type="button" class="secondary" id="condition-print">Print</button>
+        <button type="button" class="secondary" id="condition-close">Close</button>
       </div>
     </dialog>
 
