@@ -17,13 +17,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="./assets/index-lsG62GbQ.js"></script>
+    <script type="module" crossorigin src="./assets/index-CnCA6eFW.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/firebase-CAeXaymN.js">
-    <link rel="stylesheet" crossorigin href="./assets/index-jq9N9XSq.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CEoN-XHA.css">
   </head>
   <body>
     <header class="app-header">
-            <div class="header-top">
+      <div class="header-top">
         <h1 class="brand">
           <svg class="logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
             <rect width="32" height="32" rx="9" fill="currentColor" />
@@ -318,8 +318,9 @@
           <p id="list-summary" class="muted"></p>
         </div>
         <form class="quick-add" id="quick-add" novalidate hidden onsubmit="return false">
+          <button type="button" class="fold-toggle" id="quick-add-toggle" aria-expanded="false" aria-controls="quick-add-fields">Quick add</button>
           <p class="quick-add-title">Quick add <span class="muted small">Just the basics now; add the rest later.</span></p>
-          <div class="quick-add-fields">
+          <div class="quick-add-fields" id="quick-add-fields">
             <label class="field quick-name">
               <span>Name <abbr title="required">*</abbr></span>
               <input name="name" type="text" placeholder="e.g. 309 E Green St" autocomplete="off" enterkeyhint="done" />
@@ -344,18 +345,21 @@
           </div>
           <div class="duplicate-note" id="quick-duplicate" role="alert" hidden></div>
         </form>
-        <section class="countdown" aria-labelledby="countdown-title">
-          <div class="countdown-top">
-            <h3 id="countdown-title">When do you move out?</h3>
-            <label class="countdown-date">
-              <span>Move-out date</span>
-              <input id="move-date" type="date" />
-            </label>
-          </div>
-          <p class="field-error small" id="move-date-error" role="alert"></p>
-          <div id="countdown-details" hidden>
-            <ol class="countdown-steps" id="countdown-steps"></ol>
-            <p id="countdown-todo"></p>
+        <section class="countdown" id="countdown" aria-labelledby="countdown-title">
+          <button type="button" class="fold-toggle" id="countdown-toggle" aria-expanded="false" aria-controls="countdown-body">When do you move out?</button>
+          <div class="countdown-body" id="countdown-body">
+            <div class="countdown-top">
+              <h3 id="countdown-title">When do you move out?</h3>
+              <label class="countdown-date">
+                <span>Move-out date</span>
+                <input id="move-date" type="date" />
+              </label>
+            </div>
+            <p class="field-error small" id="move-date-error" role="alert"></p>
+            <div id="countdown-details" hidden>
+              <ol class="countdown-steps" id="countdown-steps"></ol>
+              <p id="countdown-todo"></p>
+            </div>
           </div>
         </section>
         <section class="coming-up" id="coming-up" aria-labelledby="coming-up-title" hidden>
