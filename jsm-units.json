@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T13:03:32.008Z",
+ "checkedAt": "2026-12-04T19:33:11.986Z",
  "units": [
   {
    "id": "129530",
@@ -317,7 +317,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-11-26T19:57:08.130Z"
+    "checkedAt": "2026-12-04T19:33:11.986Z"
    }
   },
   {
@@ -501,7 +501,7 @@
    "bedrooms": 0,
    "bathrooms": 1,
    "rentLow": 1020,
-   "rentHigh": 1180,
+   "rentHigh": 1190,
    "available": "Fall 2026, Spring 2027, Fall 2027",
    "link": "https://jsmliving.com/node/130086?bedrooms=0&unittype=502W-0-1-CORNER",
    "point": {
@@ -803,7 +803,7 @@
    "address": "602 E. Clark, Champaign, IL 61820",
    "bedrooms": 0,
    "bathrooms": 1,
-   "rentLow": 935,
+   "rentLow": 945,
    "rentHigh": 1060,
    "available": "Fall 2027",
    "link": "https://jsmliving.com/node/130432?bedrooms=0&unittype=602C-0-1-FP-1",
@@ -943,7 +943,7 @@
    "address": "700 S. Gregory, Urbana, IL 61801",
    "bedrooms": 1,
    "bathrooms": 1,
-   "rentLow": 1260,
+   "rentLow": 1265,
    "rentHigh": 1545,
    "available": "Fall 2027",
    "link": "https://jsmliving.com/node/130642?bedrooms=1&unittype=700G-1-1-STANDARD",
@@ -972,7 +972,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-11-26T19:57:08.130Z"
+    "checkedAt": "2026-12-04T19:33:11.986Z"
    }
   },
   {
@@ -981,8 +981,8 @@
    "address": "700 S. Gregory, Urbana, IL 61801",
    "bedrooms": 2,
    "bathrooms": 1,
-   "rentLow": 1850,
-   "rentHigh": 1850,
+   "rentLow": 1860,
+   "rentHigh": 1860,
    "available": "Fall 2027",
    "link": "https://jsmliving.com/node/130642?bedrooms=2&unittype=700G-2-1-STANDARD",
    "point": {
@@ -1271,8 +1271,8 @@
    "address": "1108 W. Nevada, Urbana, IL 61801",
    "bedrooms": 1,
    "bathrooms": 1,
-   "rentLow": 1015,
-   "rentHigh": 1015,
+   "rentLow": 1025,
+   "rentHigh": 1025,
    "available": "Fall 2027",
    "link": "https://jsmliving.com/node/250075?bedrooms=1&unittype=1108N-1-1-STANDARD",
    "point": {
@@ -1308,8 +1308,8 @@
    "address": "1108 W. Nevada, Urbana, IL 61801",
    "bedrooms": 2,
    "bathrooms": 1,
-   "rentLow": 1100,
-   "rentHigh": 1100,
+   "rentLow": 1120,
+   "rentHigh": 1120,
    "available": "Fall 2027",
    "link": "https://jsmliving.com/node/250075?bedrooms=2&unittype=1108N-2-1-STANDARD",
    "point": {
