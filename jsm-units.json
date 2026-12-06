@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-05T19:01:46.035Z",
+ "checkedAt": "2026-12-06T18:59:40.183Z",
  "units": [
   {
    "id": "129530",
@@ -77,7 +77,7 @@
    "bathrooms": 1,
    "rentLow": 865,
    "rentHigh": 950,
-   "available": "Fall 2027, Fall 2026, Spring 2027",
+   "available": "Fall 2026, Spring 2027, Fall 2027",
    "link": "https://jsmliving.com/node/129751?bedrooms=0&unittype=401C-0-1-STANDARD",
    "point": {
     "lat": 40.1065245,
