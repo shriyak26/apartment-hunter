@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T03:54:42.156Z",
+ "checkedAt": "2026-12-13T02:31:35.684Z",
  "units": [
   {
    "id": "129530",
@@ -44,7 +44,7 @@
    "rentLow": 2400,
    "rentHigh": 3150,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/node/129588?bedrooms=4&unittype=301W-4-2-FP3",
+   "link": "https://jsmliving.com/index.php/node/129588?bedrooms=4&unittype=301W-4-2-FP3",
    "point": {
     "lat": 40.114492,
     "lng": -88.240249
@@ -116,7 +116,7 @@
    "rentLow": 2415,
    "rentHigh": 2955,
    "available": "Fall 2026, Spring 2027",
-   "link": "https://jsmliving.com/node/130295?bedrooms=3&unittype=601S-3-2-B",
+   "link": "https://jsmliving.com/index.php/node/130295?bedrooms=3&unittype=601S-3-2-B",
    "point": {
     "lat": 40.1111907,
     "lng": -88.230581
@@ -656,7 +656,7 @@
    "rentLow": 4576,
    "rentHigh": 4576,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/node/243607?bedrooms=4&unittype=505F-4-4-D1",
+   "link": "https://jsmliving.com/index.php/node/243607?bedrooms=4&unittype=505F-4-4-D1",
    "point": {
     "lat": 40.1183015,
     "lng": -88.2321059
