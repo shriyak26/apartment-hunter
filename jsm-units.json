@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T08:11:16.730Z",
+ "checkedAt": "2026-12-16T04:55:02.524Z",
  "units": [
   {
    "id": "129530",
@@ -78,7 +78,7 @@
    "rentLow": 865,
    "rentHigh": 950,
    "available": "Fall 2026, Spring 2027, Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129751?bedrooms=0&unittype=401C-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/129751?bedrooms=0&unittype=401C-0-1-STANDARD",
    "point": {
     "lat": 40.1065245,
     "lng": -88.239477
@@ -259,7 +259,7 @@
    "rentLow": 1195,
    "rentHigh": 1195,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129400?bedrooms=0&unittype=105G-0-1-A",
+   "link": "https://jsmliving.com/node/129400?bedrooms=0&unittype=105G-0-1-A",
    "point": {
     "lat": 40.1098928,
     "lng": -88.2380081
@@ -401,7 +401,7 @@
    "rentLow": 995,
    "rentHigh": 1070,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129981?bedrooms=0&unittype=408S-0-1-C",
+   "link": "https://jsmliving.com/node/129981?bedrooms=0&unittype=408S-0-1-C",
    "point": {
     "lat": 40.113472,
     "lng": -88.2329889
@@ -503,7 +503,7 @@
    "rentLow": 1020,
    "rentHigh": 1190,
    "available": "Fall 2026, Spring 2027, Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130086?bedrooms=0&unittype=502W-0-1-CORNER",
+   "link": "https://jsmliving.com/node/130086?bedrooms=0&unittype=502W-0-1-CORNER",
    "point": {
     "lat": 40.1146803,
     "lng": -88.2318697
@@ -537,7 +537,7 @@
    "rentLow": 1075,
    "rentHigh": 1095,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130115?bedrooms=0&unittype=505C-0-1-SUITE-A",
+   "link": "https://jsmliving.com/node/130115?bedrooms=0&unittype=505C-0-1-SUITE-A",
    "point": {
     "lat": 40.1151433,
     "lng": -88.2313963
@@ -574,7 +574,7 @@
    "rentLow": 1820,
    "rentHigh": 1820,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/243607?bedrooms=0&unittype=505F-0-1-S1",
+   "link": "https://jsmliving.com/node/243607?bedrooms=0&unittype=505F-0-1-S1",
    "point": {
     "lat": 40.1183015,
     "lng": -88.2321059
@@ -607,7 +607,7 @@
    }
   },
   {
-   "id": "245414",
+   "id": "250460",
    "building": "505 S. Fifth - The Station",
    "address": "505 S. Fifth, Champaign, IL 61820",
    "bedrooms": 1,
@@ -615,7 +615,7 @@
    "rentLow": 1250,
    "rentHigh": 2050,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/node/243607?bedrooms=1&unittype=505F-1-1-A2",
+   "link": "https://jsmliving.com/node/243607?bedrooms=1&unittype=505F-1-1-Individual",
    "point": {
     "lat": 40.1183015,
     "lng": -88.2321059
@@ -626,11 +626,12 @@
     "parking": "unknown",
     "utilitiesIncluded": [
      "water",
+     "electric",
      "internet",
      "trash"
     ],
-    "utilityFee": 110,
-    "utilitiesText": "Water, Sewer, Recycling, Trash Hauling, Internet",
+    "utilityFee": 124,
+    "utilitiesText": "Water, Sewer, Recycling, Trash Hauling, Internet, Electricity",
     "amenities": [
      "Fitness Center w/ Sauna",
      "Study Center",
@@ -644,7 +645,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-15T08:11:16.730Z"
+    "checkedAt": "2026-12-16T04:55:02.524Z"
    }
   },
   {
@@ -806,7 +807,7 @@
    "rentLow": 945,
    "rentHigh": 1060,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130432?bedrooms=0&unittype=602C-0-1-FP-2",
+   "link": "https://jsmliving.com/node/130432?bedrooms=0&unittype=602C-0-1-FP-2",
    "point": {
     "lat": 40.1156646,
     "lng": -88.23019
@@ -1104,7 +1105,7 @@
    "rentLow": 1140,
    "rentHigh": 1140,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/250066?bedrooms=0&unittype=1105O-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/250066?bedrooms=0&unittype=1105O-0-1-STANDARD",
    "point": {
     "lat": 40.1067481,
     "lng": -88.2222309
@@ -1172,7 +1173,7 @@
    "rentLow": 1140,
    "rentHigh": 1140,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/250071?bedrooms=0&unittype=1107O-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/250071?bedrooms=0&unittype=1107O-0-1-STANDARD",
    "point": {
     "lat": 40.1067483,
     "lng": -88.2224838
