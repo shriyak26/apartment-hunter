@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-24T17:30:37.402Z",
+ "checkedAt": "2026-12-25T17:28:09.953Z",
  "units": [
   {
    "id": "129546",
@@ -78,7 +78,7 @@
    "rentLow": 870,
    "rentHigh": 950,
    "available": "Spring 2027, Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129751?bedrooms=0&unittype=401C-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/129751?bedrooms=0&unittype=401C-0-1-STANDARD",
    "point": {
     "lat": 40.1065245,
     "lng": -88.239477
@@ -187,7 +187,7 @@
    "rentLow": 1195,
    "rentHigh": 1195,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129400?bedrooms=0&unittype=105G-0-1-A",
+   "link": "https://jsmliving.com/node/129400?bedrooms=0&unittype=105G-0-1-A",
    "point": {
     "lat": 40.1098928,
     "lng": -88.2380081
@@ -224,7 +224,7 @@
    "rentLow": 1149,
    "rentHigh": 1149,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129559?bedrooms=1&unittype=203S-1-1-UPGRADED",
+   "link": "https://jsmliving.com/node/129559?bedrooms=1&unittype=203S-1-1-UPGRADED",
    "point": {
     "lat": 40.113472,
     "lng": -88.2329889
@@ -259,7 +259,7 @@
    "rentLow": 795,
    "rentHigh": 820,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129649?bedrooms=0&unittype=307A-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/129649?bedrooms=0&unittype=307A-0-1-STANDARD",
    "point": {
     "lat": 40.1053938,
     "lng": -88.2370198
@@ -296,7 +296,7 @@
    "rentLow": 1205,
    "rentHigh": 1325,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/129981?bedrooms=1&unittype=408S-1-1-A",
+   "link": "https://jsmliving.com/node/129981?bedrooms=1&unittype=408S-1-1-A",
    "point": {
     "lat": 40.113472,
     "lng": -88.2329889
@@ -330,7 +330,7 @@
    "rentLow": 1295,
    "rentHigh": 1325,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130020?bedrooms=1&unittype=408W-1-1-B",
+   "link": "https://jsmliving.com/node/130020?bedrooms=1&unittype=408W-1-1-B",
    "point": {
     "lat": 40.1147769,
     "lng": -88.2325788
@@ -398,7 +398,7 @@
    "rentLow": 1075,
    "rentHigh": 1095,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130115?bedrooms=0&unittype=505C-0-1-SUITE-A",
+   "link": "https://jsmliving.com/node/130115?bedrooms=0&unittype=505C-0-1-SUITE-A",
    "point": {
     "lat": 40.1151433,
     "lng": -88.2313963
@@ -476,7 +476,7 @@
    "rentLow": 1250,
    "rentHigh": 2050,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/243607?bedrooms=1&unittype=505F-1-1-Individual",
+   "link": "https://jsmliving.com/node/243607?bedrooms=1&unittype=505F-1-1-Individual",
    "point": {
     "lat": 40.1183015,
     "lng": -88.2321059
@@ -585,7 +585,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-18T16:35:33.031Z"
+    "checkedAt": "2026-12-25T17:28:09.953Z"
    }
   },
   {
@@ -597,7 +597,7 @@
    "rentLow": 1215,
    "rentHigh": 1235,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130402?bedrooms=1&unittype=601W-1-1-A",
+   "link": "https://jsmliving.com/node/130402?bedrooms=1&unittype=601W-1-1-A",
    "point": {
     "lat": 40.1141865,
     "lng": -88.2301948
@@ -668,7 +668,7 @@
    "rentLow": 1215,
    "rentHigh": 1235,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130466?bedrooms=1&unittype=603W-1-1-A",
+   "link": "https://jsmliving.com/node/130466?bedrooms=1&unittype=603W-1-1-A",
    "point": {
     "lat": 40.1142863,
     "lng": -88.2298526
@@ -703,7 +703,7 @@
    "rentLow": 1215,
    "rentHigh": 1235,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130504?bedrooms=1&unittype=605W-1-1-A",
+   "link": "https://jsmliving.com/node/130504?bedrooms=1&unittype=605W-1-1-A",
    "point": {
     "lat": 40.1141167,
     "lng": -88.2298687
@@ -738,7 +738,7 @@
    "rentLow": 1215,
    "rentHigh": 1235,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130538?bedrooms=1&unittype=607W-1-1-A",
+   "link": "https://jsmliving.com/node/130538?bedrooms=1&unittype=607W-1-1-A",
    "point": {
     "lat": 40.114248,
     "lng": -88.2295226
@@ -773,7 +773,7 @@
    "rentLow": 1265,
    "rentHigh": 1545,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130642?bedrooms=1&unittype=700G-1-1-STANDARD",
+   "link": "https://jsmliving.com/node/130642?bedrooms=1&unittype=700G-1-1-STANDARD",
    "point": {
     "lat": 40.106536,
     "lng": -88.2216909
@@ -849,7 +849,7 @@
    "rentLow": 1245,
    "rentHigh": 1470,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/130789?bedrooms=1&unittype=701G-1-1-STANDARD",
+   "link": "https://jsmliving.com/node/130789?bedrooms=1&unittype=701G-1-1-STANDARD",
    "point": {
     "lat": 40.1063054,
     "lng": -88.2217475
@@ -966,7 +966,7 @@
    "rentLow": 1140,
    "rentHigh": 1140,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/250066?bedrooms=0&unittype=1105O-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/250066?bedrooms=0&unittype=1105O-0-1-STANDARD",
    "point": {
     "lat": 40.1067481,
     "lng": -88.2222309
@@ -1034,7 +1034,7 @@
    "rentLow": 1140,
    "rentHigh": 1140,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/250071?bedrooms=0&unittype=1107O-0-1-STANDARD",
+   "link": "https://jsmliving.com/node/250071?bedrooms=0&unittype=1107O-0-1-STANDARD",
    "point": {
     "lat": 40.1067483,
     "lng": -88.2224838
@@ -1068,7 +1068,7 @@
    "rentLow": 1050,
    "rentHigh": 1220,
    "available": "Spring 2027, Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/250071?bedrooms=1&unittype=1107O-1-1-STANDARD",
+   "link": "https://jsmliving.com/node/250071?bedrooms=1&unittype=1107O-1-1-STANDARD",
    "point": {
     "lat": 40.1067483,
     "lng": -88.2224838
@@ -1136,7 +1136,7 @@
    "rentLow": 1025,
    "rentHigh": 1025,
    "available": "Fall 2027",
-   "link": "https://jsmliving.com/index.php/node/250075?bedrooms=1&unittype=1108N-1-1-STANDARD",
+   "link": "https://jsmliving.com/node/250075?bedrooms=1&unittype=1108N-1-1-STANDARD",
    "point": {
     "lat": 40.1062408,
     "lng": -88.2224628
