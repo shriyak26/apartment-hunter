@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-28T21:18:33.211Z",
+ "checkedAt": "2026-12-29T18:28:20.394Z",
  "units": [
   {
    "id": "129546",
@@ -66,7 +66,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -104,7 +104,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -141,7 +141,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -175,7 +175,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -212,7 +212,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -247,7 +247,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -318,7 +318,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -352,7 +352,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -386,7 +386,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -423,48 +423,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
-   }
-  },
-  {
-   "id": "245412",
-   "building": "505 S. Fifth - The Station",
-   "address": "505 S. Fifth, Champaign, IL 61820",
-   "bedrooms": 0,
-   "bathrooms": 1,
-   "rentLow": 1720,
-   "rentHigh": 1720,
-   "available": "Fall 2027",
-   "link": "https://jsmliving.com/node/243607?bedrooms=0&unittype=505F-0-1-S1",
-   "point": {
-    "lat": 40.1183015,
-    "lng": -88.2321059
-   },
-   "details": {
-    "phone": "(217) 800-4367",
-    "laundry": "in-unit",
-    "parking": "unknown",
-    "utilitiesIncluded": [
-     "water",
-     "internet",
-     "trash"
-    ],
-    "utilityFee": 110,
-    "utilitiesText": "Water, Sewer, Recycling, Trash Hauling, Internet",
-    "amenities": [
-     "Fitness Center w/ Sauna",
-     "Study Center",
-     "Clubroom Lounge",
-     "Outdoor Courtyard w/ BBQ",
-     "Secure Entry",
-     "Secure Package Room",
-     "Full Size Washer & Dryer",
-     "Quieter Living w/ Soundbreak XP",
-     "JSM VIP Program Access",
-     "JSM Fitness Center Access",
-     "JSM Student Center Access"
-    ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -547,7 +506,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -620,7 +579,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -656,7 +615,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -691,7 +650,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -726,7 +685,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -761,7 +720,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -837,7 +796,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -878,7 +837,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -919,7 +878,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -954,7 +913,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -988,7 +947,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -1022,7 +981,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -1056,7 +1015,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -1090,7 +1049,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -1124,7 +1083,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   },
   {
@@ -1161,7 +1120,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-22T17:49:00.782Z"
+    "checkedAt": "2026-12-29T18:28:20.394Z"
    }
   }
  ]
