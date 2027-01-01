@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-31T18:21:23.160Z",
+ "checkedAt": "2027-01-01T18:41:17.555Z",
  "units": [
   {
    "id": "129546",
@@ -530,12 +530,13 @@
     "parking": "unknown",
     "utilitiesIncluded": [
      "water",
+     "electric",
      "gas",
      "internet",
      "trash"
     ],
     "utilityFee": 111,
-    "utilitiesText": "Water, Sewer, Gas, Recycling, Trash Hauling, Internet",
+    "utilitiesText": "Water, Sewer, Gas, Recycling, Trash Hauling, Internet (Not included: electricity)",
     "amenities": [
      "Secure Entry with Intercom",
      "Laundry In Unit",
@@ -545,7 +546,7 @@
      "JSM Fitness Center Access",
      "JSM Student Center Access"
     ],
-    "checkedAt": "2026-12-25T17:28:09.953Z"
+    "checkedAt": "2027-01-01T18:41:17.555Z"
    }
   },
   {
